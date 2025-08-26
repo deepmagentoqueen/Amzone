@@ -13,7 +13,7 @@ body {
 }
  }
 
-a { text-decoration: none; color: #2B2A28; }
+a { text-decoration:none; color: #2B2A28; }
 a:hover, h4 a:hover, .solutions-card h4 a:hover {    color: #569836;}
 
 h2, h3, h4, h5 { font-family: "Albert Sans", sans-serif; font-weight: 700;  color: #2B2A28; }
@@ -35,6 +35,7 @@ h6 { font-size: 18px; font-weight: 500;}
 .padd-80 {    padding: 80px 0;}
 .padd-60 {    padding: 60px 0;}
 .padd-50 {    padding: 50px 0;}
+.pt-50{padding-top: 50px;}
 .padd-40 {    padding: 40px 0;}
 
 ul{
@@ -53,6 +54,7 @@ ul{
 	width: 100%;
 	height: 100%;
 	transition: 0.3s;
+    object-fit: cover;
 }
 
 .btn, a.link-btn {
@@ -96,7 +98,7 @@ header .btn {
     padding: 7px 0px;
     border-bottom: 2px solid transparent;
 }
-.navbar .active-link a, .navbar a:hover {
+.navbar .active-link > a, .navbar a:hover{
     color: #569836;
 	border-color: #569836;
 }
@@ -155,7 +157,7 @@ button.toggle-menu {
        left: auto;
        right: 25px;
 }
-.banner {
+.banner, .inner-banner {
     position: relative;
     color: #fff;
 }
@@ -180,7 +182,7 @@ form {
 .field {
     margin-bottom: 8px;
 }
-.field input {
+.field input, .field textarea {
     background: #F2F2F2;
     border: none;
     border-radius: 8px;
@@ -188,6 +190,7 @@ form {
     font-weight: 300;
     padding: 11px  19px;
     width: 100%;
+    outline: none;
 }
 form .btn {
     margin-top: 13px;
@@ -296,7 +299,7 @@ figure {
 .uniform-solution .row {
     justify-content: center;
 }
-.uniform-solution .section-top {
+.uniform-solution .section-top{
     margin-bottom: 36px;
 }
 .solutions-card {
@@ -451,4 +454,227 @@ footer h6 {
 .social-links a:hover{
     border-color: #569836;
     background-color: #569836;
+}
+/****************************
+************28-08-2025*********
+**********************************/
+.Contact-form {
+    background: #f9f9f9;
+}
+.support-pic {
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 30px;
+}
+.support-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.Contact-form form {
+    box-shadow: 0px 0px 14px 1px rgb(0 0 0 / 6%);
+    max-width: 600px;
+    margin: 0 auto;
+}
+.Contact-form .field input, .Contact-form .field textarea {
+    background: transparent;
+    border: 1px solid #F2F2F2;
+}
+.Contact-form button.btn {
+    width: 100%;
+}
+.Contact-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.Contact-link a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    width: calc(50% - 10px);
+}
+.Contact-link a.map-link {
+    width: 100%;
+}
+.Contact-link a:hover span {
+    background-color: #000;
+}
+.Contact-link a span {
+    background: #83b92f;
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.map iframe {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.blog .row {
+    row-gap: 25px;
+}
+.pagination {
+    justify-content: center;
+    gap: 15px;
+}
+.pagination a {
+    background: #83b92f;
+    width: 35px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 50%;
+}
+a.active-pagination, .pagination a:hover {
+    background: #000;
+}
+
+.outfit {
+    background: #F2FFDD;
+}
+.outfit .container {
+    max-width: 850px;
+}
+ .faq-section .section-top, .outfit .section-top, .our-gallery .section-top {
+    margin-bottom: 20px;
+}
+.flex-row {
+    display: flex;
+    gap: 20px;
+}
+.gallery-pic {
+    position: relative;
+    height: 100%;
+}
+.height-50 {
+    height: 50%;
+}
+.col-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.accordion-item {
+    background: #ffffff;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #569836 !important;
+}
+.accordion-button {
+    padding: 15px;
+    font-size: 20px;
+    color: #569836 !important;
+    font-family: "Albert Sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    background: #F2FFDD !important;
+    box-shadow: none !IMPORTANT;
+    border: none !important;
+}
+.accordion-button.collapsed {
+    background: transparent !important;
+    color: #000 !important;
+}
+.accordion-button span.faq-mnumber {
+    width: 25px;
+    height: 25px;
+    min-width: 25px;
+    background: #569836;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 14px;
+    margin-right: 10px;
+}
+.accordion-button.collapsed span.faq-mnumber{
+    background-color: #2B2A28;
+}
+.accordion-button::after {
+    content: "+";
+    background: none !important;
+}
+.accordion-button:not(.collapsed)::after {
+    content: "-";
+}
+.inner-banner .container {
+    min-height: 210px;
+    display: flex;
+}
+.inner-banner img {
+    width: 100%;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    z-index: -1;
+    top: 0px;
+    bottom: 0;
+    height: 100%;
+    object-fit: cover;
+}
+.inner-banner h2 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+.our-client ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.our-client li {
+    width: 16.66%;
+    text-align: center;
+    padding: 10px;
+}
+.our-client li a {
+    border: 2px solid #569836;
+    display: inline-block;
+    padding: 5px;
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+}
+.our-client li .brand-pic img {
+    max-width: 100%;
+    margin: 0 auto;
+    object-fit: scale-down;
+}
+ul.submenu {
+    position: absolute;
+    z-index: 999;
+    background: #fff;
+    padding: 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    line-height: normal;
+    border-bottom: 4px solid #83B92F;
+    box-shadow: 0px 0px 14px 1px rgb(0 0 0 / 6%);
+    top: 100%;
+    display: none;
+    left: 0px;
+    min-width: 180px;
+}
+.navbar .submenu a {
+    display: inline-block;
+}
+ul.navbar li{position: relative;}
+ul.navbar li:hover ul.submenu {
+    display: block;
+}
+.uniform-solution .col-md-4:last-child .solutions-card {
+    margin-bottom: 0px;
+}
+.about-uniform .row {
+    row-gap: 20px;
 }

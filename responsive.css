@@ -108,6 +108,7 @@ h4 {font-size: 21px;}
 .padd-80 {padding: 60px 0;}
 .padd-60 {padding: 40px 0;}
 .padd-50 {padding: 35px 0;}
+.pt-50{padding-top: 35px;}
 .padd-40 {padding: 30px 0;}
 .top-row {
     flex-wrap: wrap;
@@ -129,6 +130,12 @@ h4 {font-size: 21px;}
 }
 .supplier-card-icon img {    max-width: 80px;}
 .supplier-card-icon {    margin-top: -40px;}
+.Contact-link a {
+    width: 100%;
+}
+.our-client li {
+    width: 20%;
+}
 }
 @media(max-width:767px){
 h1 {font-size: 28px;}
@@ -137,6 +144,7 @@ h5{font-size: 16px;
     line-height: normal;
 }
 .padd-40, .padd-50{padding: 25px 0;}
+.pt-50{padding-top: 25px;}
 .padd-80 {padding: 35px 0;}
 .padd-60 {padding: 30px 0;}
 .radius-20{border-radius: 10px;}
@@ -190,14 +198,11 @@ form {
 .site-information {
     padding: 20px 0px;
 }
-.site-information .row {
+.site-information .row, .Contact-form .row, .work-flow .row  {
     row-gap: 25px;
 }
 footer h6 {
     margin-bottom: 10px;
-}
-.work-flow .row {
-    row-gap: 25px;
 }
 .fooetr-bottom .container {
     justify-content: center;
@@ -223,5 +228,34 @@ footer h6 {
     position: static;
     width: 30px;
     height: 30px;
+}
+.our-gallery .row {
+    row-gap: 25px;
+}
+.height-50 {
+    height: 100%;
+}
+.accordion-button {
+    padding: 8px;
+    font-size: 16px;
+    color: #569836 !important;
+    font-family: "Albert Sans", sans-serif;
+    font-weight: 700;
+    line-height: normal;
+    background: #F2FFDD !important;
+    box-shadow: none !IMPORTANT;
+    border: none !important;
+}
+.our-client li {
+    width: 33.33%;
+    padding: 5px;
+}
+.inner-banner p {
+    line-height: 17px;
+    font-size: 15px;
+}
+.inner-banner h2 {
+    color: #fff;
+    margin-bottom: 10px;
 }
 }
